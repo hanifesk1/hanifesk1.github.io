@@ -98,6 +98,7 @@
       <section id="contact" class="card" style="margin-top:18px">
         <h2>İletişim</h2>
         <p>Mail: <a href="mailto:ornek@ornek.com">ornek@ornek.com</a></p>
+
         <p>WhatsApp: <a href="https://wa.me/905301112233" target="_blank">Mesaj Gönder</a></p>
       </section>
     </main>
